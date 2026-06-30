@@ -1,0 +1,31 @@
+# Build artifacts
+/gb
+/sm83_test
+*.o
+*.d
+*.tmp
+*.dSYM/
+build/
+web/gb.js
+web/gb.wasm
+
+# User-supplied test resources (downloaded, never committed)
+roms/
+boot/
+tests/sm83-data/
+*.gb
+*.gbc
+*.bin
+*.sav
+
+# Editor / OS noise
+.DS_Store
+compile_commands.json
+.cache/
+
+# Local-only, not committed
+CLAUDE.md
+gb.conf
+battery
+save
+screenshots

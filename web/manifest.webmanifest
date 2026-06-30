@@ -1,0 +1,31 @@
+{
+  "name": "Game Boy Leiksveinn",
+  "short_name": "GB Leiksveinn",
+  "description": "A Game Boy (DMG) emulator that runs entirely in your browser.",
+  "start_url": "./?action=resume",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#14110f",
+  "theme_color": "#14110f",
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "Resume last game",
+      "short_name": "Resume",
+      "url": "./?action=resume",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Load a ROM",
+      "short_name": "Load ROM",
+      "url": "./?action=load",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}
